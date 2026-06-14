@@ -18,77 +18,76 @@
   <rect width="1200" height="400" fill="url(#glow1)"/>
   <rect width="1200" height="400" fill="url(#glow2)"/>
 
-  <circle cx="183" cy="58" r="2.9" fill="white" opacity="0.4"/>
-  <circle cx="372" cy="230" r="1.6" fill="white" opacity="0.7"/>
-  <circle cx="207" cy="241" r="2.8" fill="white" opacity="0.7"/>
-  <circle cx="38" cy="300" r="2.4" fill="white" opacity="0.7"/>
-  <circle cx="339" cy="132" r="2.9" fill="white" opacity="0.5"/>
-  <circle cx="174" cy="311" r="1.8" fill="white" opacity="0.3"/>
-  <circle cx="438" cy="120" r="1.6" fill="white" opacity="0.4"/>
-  <circle cx="182" cy="249" r="3.5" fill="white" opacity="0.6"/>
-  <circle cx="150" cy="124" r="3.0" fill="white" opacity="0.5"/>
-  <circle cx="423" cy="198" r="1.9" fill="white" opacity="0.5"/>
-  <circle cx="435" cy="224" r="3.3" fill="white" opacity="0.8"/>
-  <circle cx="280" cy="321" r="2.0" fill="white" opacity="0.7"/>
-  <circle cx="320" cy="53" r="3.5" fill="white" opacity="0.8"/>
-  <circle cx="346" cy="33" r="3.1" fill="white" opacity="0.4"/>
-  <circle cx="258" cy="108" r="1.5" fill="white" opacity="0.5"/>
-  <circle cx="146" cy="203" r="1.7" fill="white" opacity="0.5"/>
-  <circle cx="173" cy="350" r="3.4" fill="white" opacity="0.7"/>
-  <circle cx="397" cy="369" r="2.5" fill="white" opacity="0.4"/>
-  <circle cx="213" cy="199" r="3.2" fill="white" opacity="0.6"/>
-  <circle cx="156" cy="64" r="2.2" fill="white" opacity="0.4"/>
-  <circle cx="122" cy="348" r="2.4" fill="white" opacity="0.7"/>
-  <circle cx="80" cy="163" r="2.4" fill="white" opacity="0.3"/>
-  <circle cx="134" cy="110" r="3.5" fill="white" opacity="0.3"/>
-  <circle cx="345" cy="56" r="2.4" fill="white" opacity="0.6"/>
-  <circle cx="204" cy="250" r="3.2" fill="white" opacity="0.5"/>
-  <circle cx="168" cy="153" r="2.4" fill="white" opacity="0.6"/>
-  <circle cx="129" cy="102" r="2.6" fill="white" opacity="0.5"/>
-  <circle cx="73" cy="183" r="1.7" fill="white" opacity="0.6"/>
-  <circle cx="223" cy="299" r="3.3" fill="white" opacity="0.6"/>
-  <circle cx="31" cy="193" r="1.9" fill="white" opacity="0.4"/>
-  <circle cx="145" cy="336" r="3.5" fill="white" opacity="0.6"/>
-  <circle cx="259" cy="46" r="3.0" fill="white" opacity="0.5"/>
-  <circle cx="65" cy="139" r="1.9" fill="white" opacity="0.4"/>
-  <circle cx="314" cy="243" r="1.9" fill="white" opacity="0.3"/>
-  <circle cx="162" cy="108" r="2.7" fill="white" opacity="0.7"/>
-  <circle cx="123" cy="258" r="2.9" fill="white" opacity="0.6"/>
-  <circle cx="44" cy="176" r="2.6" fill="white" opacity="0.4"/>
-  <circle cx="125" cy="211" r="2.3" fill="white" opacity="0.7"/>
-  <circle cx="60" cy="125" r="2.5" fill="white" opacity="0.6"/>
-  <circle cx="41" cy="151" r="3.0" fill="white" opacity="0.4"/>
-  <circle cx="115" cy="337" r="2.3" fill="white" opacity="0.7"/>
-  <circle cx="40" cy="257" r="3.3" fill="white" opacity="0.5"/>
-  <circle cx="368" cy="114" r="2.7" fill="white" opacity="0.4"/>
-  <circle cx="331" cy="244" r="2.3" fill="white" opacity="0.5"/>
-  <circle cx="198" cy="343" r="2.3" fill="white" opacity="0.4"/>
-  <circle cx="320" cy="236" r="3.3" fill="white" opacity="0.5"/>
-  <circle cx="440" cy="159" r="2.0" fill="white" opacity="0.5"/>
-  <circle cx="224" cy="304" r="2.7" fill="white" opacity="0.5"/>
-  <circle cx="259" cy="270" r="3.4" fill="white" opacity="0.5"/>
-  <circle cx="302" cy="124" r="3.0" fill="white" opacity="0.5"/>
+  <circle cx="333" cy="94" r="1.6" fill="white" opacity="0.6"/>
+  <circle cx="363" cy="347" r="1.6" fill="white" opacity="0.4"/>
+  <circle cx="311" cy="222" r="2.3" fill="white" opacity="0.8"/>
+  <circle cx="379" cy="56" r="1.6" fill="white" opacity="0.6"/>
+  <circle cx="104" cy="154" r="2.8" fill="white" opacity="0.4"/>
+  <circle cx="138" cy="331" r="2.4" fill="white" opacity="0.6"/>
+  <circle cx="93" cy="229" r="2.6" fill="white" opacity="0.7"/>
+  <circle cx="87" cy="90" r="3.0" fill="white" opacity="0.6"/>
+  <circle cx="381" cy="109" r="3.5" fill="white" opacity="0.8"/>
+  <circle cx="310" cy="175" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="355" cy="277" r="2.2" fill="white" opacity="0.4"/>
+  <circle cx="304" cy="39" r="3.3" fill="white" opacity="0.3"/>
+  <circle cx="222" cy="114" r="1.7" fill="white" opacity="0.6"/>
+  <circle cx="39" cy="294" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="192" cy="229" r="2.5" fill="white" opacity="0.3"/>
+  <circle cx="326" cy="196" r="2.6" fill="white" opacity="0.3"/>
+  <circle cx="423" cy="49" r="3.0" fill="white" opacity="0.6"/>
+  <circle cx="393" cy="249" r="2.6" fill="white" opacity="0.5"/>
+  <circle cx="297" cy="83" r="3.5" fill="white" opacity="0.5"/>
+  <circle cx="433" cy="78" r="2.3" fill="white" opacity="0.8"/>
+  <circle cx="100" cy="156" r="2.4" fill="white" opacity="0.4"/>
+  <circle cx="310" cy="353" r="2.6" fill="white" opacity="0.6"/>
+  <circle cx="140" cy="319" r="1.6" fill="white" opacity="0.4"/>
+  <circle cx="216" cy="65" r="2.5" fill="white" opacity="0.7"/>
+  <circle cx="137" cy="119" r="1.8" fill="white" opacity="0.6"/>
+  <circle cx="423" cy="310" r="2.7" fill="white" opacity="0.4"/>
+  <circle cx="303" cy="355" r="2.2" fill="white" opacity="0.4"/>
+  <circle cx="226" cy="251" r="3.0" fill="white" opacity="0.4"/>
+  <circle cx="108" cy="132" r="2.7" fill="white" opacity="0.5"/>
+  <circle cx="240" cy="320" r="2.3" fill="white" opacity="0.3"/>
+  <circle cx="82" cy="125" r="2.0" fill="white" opacity="0.8"/>
+  <circle cx="38" cy="105" r="2.9" fill="white" opacity="0.5"/>
+  <circle cx="133" cy="49" r="2.9" fill="white" opacity="0.7"/>
+  <circle cx="163" cy="293" r="1.8" fill="white" opacity="0.5"/>
+  <circle cx="52" cy="72" r="3.0" fill="white" opacity="0.6"/>
+  <circle cx="208" cy="125" r="3.4" fill="white" opacity="0.6"/>
+  <circle cx="283" cy="82" r="3.3" fill="white" opacity="0.8"/>
+  <circle cx="419" cy="316" r="2.3" fill="white" opacity="0.4"/>
+  <circle cx="310" cy="169" r="1.7" fill="white" opacity="0.8"/>
+  <circle cx="438" cy="359" r="1.8" fill="white" opacity="0.7"/>
+  <circle cx="43" cy="219" r="2.6" fill="white" opacity="0.7"/>
+  <circle cx="438" cy="265" r="3.3" fill="white" opacity="0.4"/>
+  <circle cx="283" cy="273" r="3.4" fill="white" opacity="0.7"/>
+  <circle cx="294" cy="47" r="3.3" fill="white" opacity="0.8"/>
+  <circle cx="155" cy="269" r="2.5" fill="white" opacity="0.3"/>
+  <circle cx="179" cy="284" r="2.5" fill="white" opacity="0.6"/>
+  <circle cx="285" cy="151" r="2.9" fill="white" opacity="0.8"/>
+  <circle cx="256" cy="343" r="3.0" fill="white" opacity="0.7"/>
+  <circle cx="250" cy="328" r="2.9" fill="white" opacity="0.3"/>
+  <circle cx="294" cy="356" r="2.6" fill="white" opacity="0.5"/>
 
-  <line x1="408" y1="347" x2="460" y2="328" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="193" y1="57" x2="268" y2="26" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="287" y1="43" x2="339" y2="44" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="173" y1="331" x2="213" y2="377" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="68" y1="258" x2="116" y2="273" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="238" y1="270" x2="308" y2="273" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="247" y1="277" x2="287" y2="308" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="284" y1="160" x2="337" y2="155" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="377" y1="313" x2="438" y2="277" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="358" y1="66" x2="423" y2="80" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="286" y1="194" x2="328" y2="148" stroke="white" stroke-width="0.5" opacity="0.12"/>
-  <line x1="102" y1="234" x2="167" y2="210" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="152" y1="285" x2="196" y2="319" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="82" y1="59" x2="128" y2="57" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="167" y1="118" x2="230" y2="130" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="217" y1="165" x2="283" y2="166" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="265" y1="272" x2="336" y2="225" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="214" y1="295" x2="257" y2="274" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="280" y1="323" x2="324" y2="337" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="277" y1="319" x2="337" y2="280" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="73" y1="104" x2="147" y2="62" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="345" y1="107" x2="387" y2="119" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="129" y1="321" x2="205" y2="325" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <line x1="327" y1="232" x2="372" y2="204" stroke="white" stroke-width="0.5" opacity="0.12"/>
 
-  <!-- 分隔线 4:6 位置 -->
   <line x1="480" y1="50" x2="480" y2="350" stroke="white" stroke-width="0.5" opacity="0.12"/>
 
-  <text x="510" y="120" font-family="'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="800" fill="white" letter-spacing="3">AI FOR TEXTILE PROCUREMENT</text>
-  <text x="510" y="185" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="500" fill="white" opacity="0.9" letter-spacing="3">纺织采购 AI 学习指南</text>
-  <text x="510" y="225" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="300" fill="white" opacity="0.5" letter-spacing="1.5">纺织行业 · 坯布采购 · AI 学习 · 面试题库 · 实战指南</text>
-  <text x="510" y="275" font-family="'SF Mono','Fira Code','Consolas',monospace" font-size="12" fill="white" opacity="0.4" letter-spacing="1.5">VitePress · Markdown</text>
-  <line x1="510" y1="315" x2="1170" y2="315" stroke="white" stroke-width="0.5" opacity="0.1"/>
-  <text x="510" y="345" font-family="'SF Mono','Fira Code','Consolas',monospace" font-size="10" fill="white" opacity="0.3" letter-spacing="1">TEXTILE · PROCUREMENT · AI · LEARNING</text>
+  <text x="540" y="120" font-family="'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="800" fill="white" letter-spacing="3">AI FOR TEXTILE PROCUREMENT</text>
+  <text x="540" y="185" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="500" fill="white" opacity="0.9" letter-spacing="3">纺织采购 AI 学习指南</text>
+  <text x="540" y="225" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="300" fill="white" opacity="0.5" letter-spacing="1.5">纺织行业 · 坯布采购 · AI 学习 · 面试题库 · 实战指南</text>
+  <text x="540" y="275" font-family="'SF Mono','Fira Code','Consolas',monospace" font-size="12" fill="white" opacity="0.4" letter-spacing="1.5">VitePress · Markdown</text>
+  <line x1="540" y1="315" x2="1170" y2="315" stroke="white" stroke-width="0.5" opacity="0.1"/>
+  <text x="540" y="345" font-family="'SF Mono','Fira Code','Consolas',monospace" font-size="10" fill="white" opacity="0.3" letter-spacing="1">TEXTILE · PROCUREMENT · AI · LEARNING</text>
 </svg>
